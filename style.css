@@ -1,0 +1,24 @@
+:root{--paper:#f7f4ee;--ink:#1d2621;--green:#1f5a43;--soft:#5b665f;--line:#d8d2c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 "Public Sans",system-ui,sans-serif}
+main,footer{width:min(100% - 2.5rem,40rem);margin-inline:auto}
+main{padding:4rem 0 2rem}
+.mark{font:600 .8rem/1 "Public Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 2.5rem}
+h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:0 0 1.25rem}
+h2{font-size:1.75rem;margin:0 0 1rem}
+.lead{font-size:1.2rem;color:var(--soft);margin:0}
+section{border-top:1px solid var(--line);margin-top:3rem;padding-top:2.25rem}
+.steps{margin:0;padding-left:1.4rem}
+.steps li{margin-bottom:1rem;padding-left:.3rem}
+.steps li::marker{font-family:"Newsreader",serif;font-weight:600;color:var(--green)}
+.price{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;margin-bottom:1rem}
+.amount{margin:0;font-size:1.05rem;color:var(--soft)}
+.amount span{display:block;font:600 2.8rem/1.1 "Newsreader",serif;color:var(--ink)}
+.list{margin:0;padding-left:1.2rem}
+.list li{margin-bottom:.4rem}
+a{color:var(--green);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.contact p{font-size:1.15rem}
+.contact a{font-weight:600;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 3rem;color:var(--soft);font-size:.9rem}
